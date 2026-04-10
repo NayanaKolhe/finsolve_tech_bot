@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ─── Light mode tokens ─────────────────────────────────────────── */
+:root {
+  --bg-page:      #f1f5f9;   /* slate-100  */
+  --bg-surface:   #ffffff;   /* white      */
+  --bg-panel:     #f8fafc;   /* slate-50   */
+  --border:       #e2e8f0;   /* slate-200  */
+  --text-primary: #0f172a;   /* slate-900  */
+  --text-muted:   #64748b;   /* slate-500  */
+  --accent:       #6366f1;   /* indigo-500 */
+  --accent-hover: #4f46e5;   /* indigo-600 */
+}
+
+/* ─── Dark mode tokens ──────────────────────────────────────────── */
+.dark {
+  --bg-page:      #0f172a;   /* slate-900  */
+  --bg-surface:   #1e293b;   /* slate-800  */
+  --bg-panel:     #1e293b;   /* slate-800  */
+  --border:       #334155;   /* slate-700  */
+  --text-primary: #f1f5f9;   /* slate-100  */
+  --text-muted:   #94a3b8;   /* slate-400  */
+  --accent:       #818cf8;   /* indigo-400 */
+  --accent-hover: #6366f1;   /* indigo-500 */
+}
+
+body {
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+/* ─── Scrollbar styling ─────────────────────────────────────────── */
+::-webkit-scrollbar        { width: 6px; }
+::-webkit-scrollbar-track  { background: transparent; }
+::-webkit-scrollbar-thumb  { background: var(--border); border-radius: 3px; }
